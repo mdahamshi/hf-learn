@@ -212,7 +212,7 @@ tempCodeRunnerFile.py
 
 # Ruff stuff:
 .ruff_cache/
-
+Go
 # PyPI configuration file
 .pypirc
 
@@ -226,4 +226,4 @@ __marimo__/
 .vscode
 AlfredAgent/
 github/
-
+smolagents/
